@@ -10,8 +10,10 @@ Want to learn about simulation, optimization, risk analysis and forecasting? Joi
 
 Things to remember when developping (on going)
 ---------------------------
-1.) When you add a function, dont forget to export in the main file
-2.) Documentation Docstrings must can't have line spaces between description and function, otherwise text wont show up
+1. When you add a function, don't forget to export in the main file
+2. Documentation Docstrings must can't have line spaces between description and function, otherwise text won't show up
+3. ...
+
 
 
 Items to develop in MC Hammer
