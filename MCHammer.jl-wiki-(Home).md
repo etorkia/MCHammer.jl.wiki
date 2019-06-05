@@ -1,5 +1,3 @@
-Welcome to the MCHammer.jl wiki!
-
 We Need You!
 ---------------------------
 Want to learn about simulation, optimization, risk analysis and forecasting? Join our team and help us build the best Monte-Carlo modeling and simulation package. Current project advisors include:
